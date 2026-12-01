@@ -1,6 +1,4 @@
-# Acrelate
-
-**Explore Ideas. Build Possibilities.**
+![Acrelate — Explore Ideas. Build Possibilities.](assets/banner.png)
 
 探索想法，构建可能。
 
