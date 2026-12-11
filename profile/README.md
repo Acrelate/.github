@@ -21,4 +21,4 @@ At **Acrelate**, we explore practical ideas at the intersection of artificial in
 
 **Keep exploring. Keep building.**
 
-[Explore our repositories on GitHub](https://github.com/Acrelate)
+[Visit our website](https://acrelate.github.io/)
